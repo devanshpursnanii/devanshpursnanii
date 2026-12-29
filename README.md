@@ -4,7 +4,7 @@
 
 ## About Me
 
-I'm someone who's full of ideas and enjoys tinkering with technology, exploring what's possible and turning interesting ideas into working products.
+| full of ideas | enjoys tinkering with technology | exploring what's possible | turning interesting ideas into working products |
 
 I like experimenting with Python, AI, LLMs and emerging technologies to build things that are not just technically interesting but genuinely useful. Whether it's an agentic workflow, a research assistant or a conversational AI application, I enjoy taking projects beyond the idea stage and figuring out how to make them work in the real world.
 
